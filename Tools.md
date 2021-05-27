@@ -19,3 +19,7 @@
 
 ## XML und Python
 * [Introduction to the python lxml library](https://stackabuse.com/introduction-to-the-python-lxml-library/)
+
+## Datenmanagement
+* speichern von Pandas Dataframes als echte CSV-Dateien und als [Pickle](https://docs.python.org/3/library/pickle.html)
+* Korpora ggf auch als Pickle speichern, um Daten besser miteinander teilen zu können (Reproduzierbarkeit, leichteres Abrufen, diesdas)
