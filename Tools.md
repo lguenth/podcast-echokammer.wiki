@@ -22,4 +22,4 @@
 
 ## Datenmanagement
 * speichern von Pandas Dataframes als echte CSV-Dateien und als [Pickle](https://docs.python.org/3/library/pickle.html)
-* Korpora ggf auch als Pickle speichern, um Daten besser miteinander teilen zu können (Reproduzierbarkeit, leichteres Abrufen, diesdas)
+* Korpora (d.h. Listen) ggf auch als Pickle speichern, um Daten besser miteinander teilen zu können (Reproduzierbarkeit, leichteres Abrufen, diesdas)
